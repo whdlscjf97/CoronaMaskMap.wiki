@@ -1,4 +1,4 @@
-## Adapter.java, AddressService.java, Responese.java, Search_fragment.java, MaskAddress interface생성
+## Search 디렉토리
 
 ### AddressService.java
 AddressService.java에서 공공데이터를 retrofit을 이용하여 받음
